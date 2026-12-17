@@ -1,0 +1,91 @@
+labels:
+  - name: feature
+    color: "0E8A16"
+    description: "Tính năng hoặc Epic"
+  - name: use-case
+    color: "1D76DB"
+    description: "User Story / Use Case"
+  - name: bug
+    color: "D73A4A"
+    description: "Lỗi cần xử lý"
+  - name: change-request
+    color: "FBCA04"
+    description: "Yêu cầu thay đổi"
+  - name: epic
+    color: "5319E7"
+    description: "Epic nhóm NEED/FEAT"
+  - name: story
+    color: "C2E0C6"
+    description: "User Story"
+  - name: task
+    color: "0052CC"
+    description: "Task SUPL"
+  - name: NEED-01
+    color: "BFD4F2"
+    description: "Nhóm yêu cầu NEED-01"
+  - name: NEED-02
+    color: "BFD4F2"
+    description: "Nhóm yêu cầu NEED-02"
+  - name: NEED-03
+    color: "BFD4F2"
+    description: "Nhóm yêu cầu NEED-03"
+  - name: P0
+    color: "B60205"
+    description: "Ưu tiên khẩn cấp"
+  - name: P1
+    color: "D93F0B"
+    description: "Ưu tiên cao"
+  - name: P2
+    color: "FBCA04"
+    description: "Ưu tiên thường"
+  - name: P3
+    color: "0E8A16"
+    description: "Ưu tiên thấp"
+  - name: Backlog
+    color: "D4C5F9"
+    description: "Chưa phân tích"
+  - name: In Analysis
+    color: "FBCA04"
+    description: "Đang phân tích"
+  - name: Specified
+    color: "A2EEEF"
+    description: "Đã đặc tả"
+  - name: In Dev
+    color: "0E8A16"
+    description: "Đang phát triển"
+  - name: In Review
+    color: "1D76DB"
+    description: "Đang review"
+  - name: Done
+    color: "0075CA"
+    description: "Hoàn tất"
+  - name: FURPS-Functionality
+    color: "C5DEF5"
+    description: "Khía cạnh chức năng"
+  - name: FURPS-Usability
+    color: "C5DEF5"
+    description: "Khía cạnh khả dụng"
+  - name: FURPS-Reliability
+    color: "C5DEF5"
+    description: "Khía cạnh độ tin cậy"
+  - name: FURPS-Performance
+    color: "C5DEF5"
+    description: "Khía cạnh hiệu năng"
+  - name: FURPS-Supportability
+    color: "C5DEF5"
+    description: "Khía cạnh hỗ trợ/bảo trì"
+  - name: FURPS+-Security
+    color: "E4E669"
+    description: "Ràng buộc bảo mật"
+  - name: FURPS+-Interface
+    color: "E4E669"
+    description: "Ràng buộc giao diện/tích hợp"
+  - name: FURPS+-Design
+    color: "E4E669"
+    description: "Ràng buộc thiết kế"
+  - name: FURPS+-Implementation
+    color: "E4E669"
+    description: "Ràng buộc triển khai"
+  - name: FURPS+-Physical
+    color: "E4E669"
+    description: "Ràng buộc vật lý/môi trường"
